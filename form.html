@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+</head>
+<body>
+
+  <h2>Registration Form</h2>
+
+  <form action="submit_form.php" method="post">
+    
+    <!-- Text fields -->
+    <label for="company">Company:</label>
+    <input type="text" id="company" name="company" required><br><br>
+
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" required><br><br>
+
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname" required><br><br>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="title">Title:</label>
+    <input type="text" id="title" name="title"><br><br>
+
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" name="phone"><br><br>
+
+    <!-- Checkbox -->
+    <label for="cancel">Cancel Registration:</label>
+    <input type="checkbox" id="cancel" name="cancel"><br><br>
+
+    <!-- Dropdown -->
+    <label for="session">252 Training Session 2010:</label>
+    <select id="session" name="session">
+      <option value="">--Select a date--</option>
+      <option value="date1">Date 1</option>
+      <option value="date2">Date 2</option>
+      <option value="date3">Date 3</option>
+    </select><br><br>
+
+    <!-- Radio buttons -->
+    <label>Job Function:</label><br>
+    <input type="radio" id="campaign" name="job" value="Campaign Management">
+    <label for="campaign">Campaign Management</label><br>
+
+    <input type="radio" id="crm" name="job" value="CRM Administration">
+    <label for="crm">CRM Administration</label><br>
+
+    <input type="radio" id="emaildep" name="job" value="Email Deployment">
+    <label for="emaildep">Email Deployment</label><br>
+
+    <input type="radio" id="partner" name="job" value="Partner">
+    <label for="partner">Partner</label><br>
+
+    <input type="radio" id="employee" name="job" value="Employee">
+    <label for="employee">Employee</label><br><br>
+
+    <!-- Extra fields -->
+    <label for="diet">Dietary Requirements:</label>
+    <input type="text" id="diet" name="diet"><br><br>
+
+    <label for="expect">Expectations?</label><br>
+    <textarea id="expect" name="expect" rows="4" cols="40"></textarea><br><br>
+
+    <!-- Submit button -->
+    <input type="submit" value="Submit">
+
+  </form>
+
+</body>
+</html>
